@@ -1,5 +1,7 @@
-# Raish Trading website
+# raishtrading.com
 
-Source for https://raishtrading.com. Edit `build.py`, run `python build.py`, commit and push: GitHub Pages serves the `docs` folder.
+The live site is the `docs/` folder on `main` (GitHub Pages). Do not remove `docs/CNAME`.
 
-The domain also carries company email: never change its MX, TXT or autodiscover DNS records.
+To change it: edit `build.py`, run `bash render.sh` (makes `draft/` with pictures of each page), check it,
+run `bash publish.sh`, then commit and push. Photos of people go in `photos/` (`robert.jpg`, `avromy.jpg`);
+stock photos are in `stock/` (sources in `stock/SOURCES.md`).
