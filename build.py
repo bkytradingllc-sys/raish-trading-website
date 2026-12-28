@@ -53,7 +53,7 @@ ol{{list-style:none;padding:0;margin:48px 0 0;display:grid;grid-template-columns
 .ship img{{display:block;width:100%;height:clamp(260px,40vw,540px);object-fit:cover;object-position:50% 70%}}.exp{{background:{TEAL};color:#fff}}dl{{margin:0}}dl div{{padding-block:22px;border-top:1px solid #46494c}}dt{{font-size:22px;font-weight:600}}dd{{margin:4px 0 0;color:#d3d1cd}}
 .contact p{{font-size:20px;margin:18px 0 32px;max-width:56ch}}.mail{{font-size:clamp(25px,4.4vw,56px);font-weight:700;letter-spacing:-.02em;text-decoration-color:{ORANGE};overflow-wrap:anywhere}}
 footer{{background:{INK};color:#d3d1cd;font-size:15px}}footer .in{{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;padding-block:26px}}
-@media(max-width:1080px){{.nums .in{{flex-direction:column;align-items:start}}article{{grid-template-columns:1fr}}.face{{min-height:260px;aspect-ratio:4/3}}}}
+@media(max-width:1080px){{.nums .in{{flex-direction:column;align-items:start}}article{{grid-template-columns:1fr}}.face{{min-height:260px;aspect-ratio:4/3}}article .bio{{padding:24px 0 0}}article img.face{{max-width:300px}}}}
 @media(max-width:800px){{.hero,.two,.team,ol,.cats{{grid-template-columns:minmax(0,1fr)}}.top::before{{background:linear-gradient(rgba(14,14,14,.9),rgba(14,14,14,.78) 60%,rgba(14,14,14,.45))}}header{{flex-wrap:wrap;gap:12px 20px}}nav{{width:100%;gap:4px 22px;flex-wrap:wrap;font-size:16px}}.nums .in{{flex-direction:column;align-items:start;gap:26px}}ol{{gap:30px}}}}
 @media(prefers-reduced-motion:reduce){{html{{scroll-behavior:auto}}}}
 nav a[aria-current]{{box-shadow:inset 0 -3px {ORANGE}}}main{{display:block}}.page{{background:{INK};color:#fff}}.page h1{{font-size:clamp(38px,4.6vw,60px);padding-block:clamp(40px,6vw,84px)}}
@@ -65,7 +65,7 @@ nav a[aria-current]{{box-shadow:inset 0 -3px {ORANGE}}}main{{display:block}}.pag
 .hero .btn:hover{{background:{INK};color:#fff}}.nums{{background:#fff;color:{INK}}}.nums .big{{color:#cf4614}}
 .cats{{max-width:1240px;margin:auto;padding:0 max(5vw,20px) clamp(56px,7vw,96px);gap:32px}}figure{{color:{INK}}}figcaption{{padding:20px 0 0}}figcaption h3{{font-size:26px}}
 .page{{background:{PALE};color:{INK}}}.page h1{{padding-block:clamp(32px,4.5vw,64px)}}.exp{{background:#fff;color:{INK}}}.exp dl div{{border-color:#cfcbc5}}.exp dd{{color:#4a4c4e}}
-img.face{{display:block;object-position:50% 30%}}
+img.face{{display:block;object-position:50% 30%;height:auto;min-height:0;aspect-ratio:1;align-self:start}}article{{padding:28px}}.bio{{padding:0 0 0 28px}}
 @media(max-width:800px){{.hero,.cats{{grid-template-columns:minmax(0,1fr)}}.hero .say{{padding:44px max(5vw,20px)}}.hero img{{min-height:0;height:320px}}}}
 '''
 MENU = [("index.html","Home"),("what-we-do.html","What we do"),("who-we-are.html","Who we are"),("contact.html","Contact us")]
