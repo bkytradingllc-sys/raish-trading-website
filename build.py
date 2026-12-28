@@ -35,7 +35,7 @@ def person(name, line, bio, bg, fg):
     m = f"{name.lower()}@raishtrading.com"
     return f'<article>{face(name,bg,fg)}<div class="bio"><h3>{name} {LAST[name]}</h3><strong>{line}</strong><p>{bio}</p><a href="mailto:{m}">{m}</a></div></article>'
 people = (person("Robert","E-commerce","Robert Silberman has more than 20 years of experience in e-commerce and selling on Amazon, including strong experience in music and audio. Robert is a graduate of Yeshivath Beth Moshe, the rabbinical college in Scranton, Pennsylvania.",ORANGE,INK)
-        + person("Avromy","Tools, hardware and homeware","Avromy Berkowitz is an innovator in selling tools, hardware and homeware online.","#d8d3cb",INK))
+        + person("Avromy","Tools, hardware and homeware","Avromy Berkowitz has spent more than 10 years finding innovative ways to sell tools, hardware and homeware online, building strong, long-lasting relationships with brands.","#d8d3cb",INK))
 
 CSS = f'''
 *{{box-sizing:border-box;min-width:0}}html{{scroll-behavior:smooth}}body{{margin:0;font:17px/1.6 "Schibsted Grotesk","Segoe UI",Arial,sans-serif;color:{INK};background:#fff;overflow-x:clip}}

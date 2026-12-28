@@ -2,7 +2,7 @@ cd "$(dirname "$0")"; python build.py || exit 1
 CH="/c/Program Files/Google/Chrome/Application/chrome.exe"; D=$(pwd -W); P=$(cygpath -m "$(mktemp -d)")
 s(){ "$CH" --headless=new --disable-gpu --hide-scrollbars --user-data-dir="$P" --virtual-time-budget=8000 "$@" >/dev/null 2>&1; }
 s --default-background-color=00000000 --window-size=512,612 --screenshot="$D/draft/logo-mark.png" "file:///$D/draft/mark.html"
-s --default-background-color=00000000 --window-size=1300,460 --screenshot="$D/draft/logo.png" "file:///$D/draft/logo.html"
+s --default-background-color=00000000 --window-size=1700,460 --screenshot="$D/draft/logo.png" "file:///$D/draft/logo.html"
 for n in index what-we-do who-we-are contact; do
 s --window-size=1296,3400 --screenshot="$D/draft/$n.png" "file:///$D/draft/$n.html"
 s --window-size=520,4400 --screenshot="$D/draft/$n-phone.png" "file:///$D/draft/$n.html"; done
